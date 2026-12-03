@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the specific archived release."
+type: software
+title: "ΤΠΕ Β1.1 — Φιλολογικά 2026"
+authors:
+  - family-names: "Tzortzakakis"
+    given-names: "Ioannis"
+abstract: "Unofficial web-based preparation aid for ICT B1.1 certification for philologists. The question bank is not official; independent validation and review of third-party instructional material are required before permanent archiving."
+repository-code: "https://github.com/itzortzak/tpe-b1-2026"
+keywords:
+  - "teacher education"
+  - "ICT certification"
+  - "assessment"
